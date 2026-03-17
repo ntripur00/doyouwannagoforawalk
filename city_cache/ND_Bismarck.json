@@ -1,0 +1,112 @@
+[
+  {
+    "id": "node/13040462868",
+    "osm_id": 13040462868,
+    "osm_type": "node",
+    "name": "Unnamed Dog Park",
+    "lat": 46.8388995,
+    "lng": -100.7817094,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "leisure": "dog_park",
+      "source": "City of Bismarck"
+    }
+  },
+  {
+    "id": "way/576127937",
+    "osm_id": 576127937,
+    "osm_type": "way",
+    "name": "Lasalle Dog Park",
+    "lat": 46.8633354,
+    "lng": -100.8114596,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "leisure": "dog_park",
+      "name": "Lasalle Dog Park"
+    }
+  },
+  {
+    "id": "way/901859840",
+    "osm_id": 901859840,
+    "osm_type": "way",
+    "name": "Dog Town",
+    "lat": 46.8168736,
+    "lng": -100.8808597,
+    "address": "810, 8th Avenue South",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "addr:housenumber": "810",
+      "addr:street": "8th Avenue South",
+      "leisure": "dog_park",
+      "name": "Dog Town"
+    }
+  }
+]

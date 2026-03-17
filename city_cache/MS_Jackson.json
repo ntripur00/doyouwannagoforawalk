@@ -1,0 +1,108 @@
+[
+  {
+    "id": "node/12388198819",
+    "osm_id": 12388198819,
+    "osm_type": "node",
+    "name": "Unnamed Dog Park",
+    "lat": 32.2772816,
+    "lng": -90.0151707,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "leisure": "dog_park"
+    }
+  },
+  {
+    "id": "way/1016773906",
+    "osm_id": 1016773906,
+    "osm_type": "way",
+    "name": "Unnamed Dog Park",
+    "lat": 32.1912247,
+    "lng": -90.2620368,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "access": "private",
+      "leisure": "dog_park"
+    }
+  },
+  {
+    "id": "way/1339234755",
+    "osm_id": 1339234755,
+    "osm_type": "way",
+    "name": "Unnamed Dog Park",
+    "lat": 32.2773655,
+    "lng": -90.0152755,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "leisure": "dog_park"
+    }
+  }
+]

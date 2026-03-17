@@ -1,0 +1,41 @@
+[
+  {
+    "id": "way/139042510",
+    "osm_id": 139042510,
+    "osm_type": "way",
+    "name": "Las Cruces Dog Park",
+    "lat": 32.3164678,
+    "lng": -106.7616541,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "yes",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "barrier": "fence",
+      "leisure": "dog_park",
+      "lit": "yes",
+      "name": "Las Cruces Dog Park",
+      "source": "Bing"
+    }
+  }
+]

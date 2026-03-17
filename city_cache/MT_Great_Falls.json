@@ -1,0 +1,75 @@
+[
+  {
+    "id": "way/545780138",
+    "osm_id": 545780138,
+    "osm_type": "way",
+    "name": "Pacific Steel & Recycling Trailside Dog Park",
+    "lat": 47.5162678,
+    "lng": -111.2945328,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "leisure": "dog_park",
+      "name": "Pacific Steel & Recycling Trailside Dog Park"
+    }
+  },
+  {
+    "id": "way/1413423382",
+    "osm_id": 1413423382,
+    "osm_type": "way",
+    "name": "Unnamed Dog Park",
+    "lat": 47.4746769,
+    "lng": -111.3610114,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "brand": "Love's",
+      "brand:wikidata": "Q1872496",
+      "leisure": "dog_park"
+    }
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "way/608626305",
+    "osm_id": 608626305,
+    "osm_type": "way",
+    "name": "Pixie's Memorial Dog Park",
+    "lat": 30.4096539,
+    "lng": -88.9527903,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "leisure": "dog_park",
+      "name": "Pixie's Memorial Dog Park"
+    }
+  },
+  {
+    "id": "way/1413450268",
+    "osm_id": 1413450268,
+    "osm_type": "way",
+    "name": "Unnamed Dog Park",
+    "lat": 30.4520486,
+    "lng": -88.9340935,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "brand": "Love's",
+      "brand:wikidata": "Q1872496",
+      "leisure": "dog_park"
+    }
+  },
+  {
+    "id": "way/1413450317",
+    "osm_id": 1413450317,
+    "osm_type": "way",
+    "name": "Unnamed Dog Park",
+    "lat": 30.4192433,
+    "lng": -89.1909045,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "brand": "Love's",
+      "brand:wikidata": "Q1872496",
+      "leisure": "dog_park"
+    }
+  }
+]

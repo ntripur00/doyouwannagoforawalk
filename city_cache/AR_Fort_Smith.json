@@ -1,0 +1,38 @@
+[
+  {
+    "id": "way/1311321807",
+    "osm_id": 1311321807,
+    "osm_type": "way",
+    "name": "Chaffee Crossing Dog Park",
+    "lat": 35.3040948,
+    "lng": -94.3322783,
+    "address": "",
+    "website": "",
+    "phone": "",
+    "opening_hours": "",
+    "operator": "",
+    "surface": "",
+    "description": "",
+    "fee": "unknown",
+    "wheelchair": "unknown",
+    "amenities": {
+      "off_leash": "yes",
+      "fenced": "unknown",
+      "water": "unknown",
+      "poop_bags": "unknown",
+      "small_dog_area": "unknown",
+      "large_dog_area": "unknown",
+      "agility_equipment": "unknown",
+      "parking": "unknown",
+      "lit": "unknown",
+      "benches": "unknown",
+      "shade": "unknown",
+      "shelter": "unknown",
+      "wheelchair": "unknown"
+    },
+    "_raw_tags": {
+      "leisure": "dog_park",
+      "name": "Chaffee Crossing Dog Park"
+    }
+  }
+]
